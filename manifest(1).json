@@ -1,0 +1,10 @@
+{
+  "name": "Jacqueline · Weekdashboard",
+  "short_name": "Jacqueline",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#5A2A34",
+  "theme_color": "#5A2A34",
+  "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]
+}
